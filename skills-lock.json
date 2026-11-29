@@ -190,6 +190,12 @@
       "sourceType": "local",
       "skillPath": ".claude/skills/phone-call-bland/SKILL.md",
       "computedHash": "9ff48d40bfda16374bf32f2f47f2bdb225f3380688c0f4d71b3d83d4c9eb2487"
+    },
+    "find-public-api": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".claude/skills/find-public-api/SKILL.md",
+      "computedHash": "176370558e3696ee2e6a9ff8a13ed32809fa80e45122a4c0b07b18c8c87d4647"
     }
   }
 }

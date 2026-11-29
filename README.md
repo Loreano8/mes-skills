@@ -14,6 +14,9 @@ Skills de design, de vidéo et de présentation, utilisables dans n'importe quel
   puis lire la transcription. Il faut une clé API Bland (app.bland.ai → Settings → API keys)
   dans `BLAND_API_KEY`, et votre numéro dans `BLAND_PHONE_NUMBER` (format `+33612345678`).
   Ne collez jamais la clé dans le chat.
+- `.claude/skills/find-public-api/` : trouve une API publique (météo, sport, actus, devises…) dans l'annuaire
+  [public-apis](https://github.com/public-apis/public-apis) (2 600+ API, licence MIT), vérifie qu'elle répond,
+  puis la branche dans le projet. Script : `scripts/search_apis.py weather --no-auth --check`.
 - `.agents/skills/` : frontend-design (même skill, pour les autres outils).
 - `skills-lock.json` : d'où vient chaque skill.
 
