@@ -184,6 +184,12 @@
       "sourceType": "github",
       "skillPath": "skills/writing-skills/SKILL.md",
       "computedHash": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe"
+    },
+    "phone-call-bland": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".claude/skills/phone-call-bland/SKILL.md",
+      "computedHash": "9ff48d40bfda16374bf32f2f47f2bdb225f3380688c0f4d71b3d83d4c9eb2487"
     }
   }
 }
