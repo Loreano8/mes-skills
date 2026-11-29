@@ -17,6 +17,8 @@ Skills de design, de vidéo et de présentation, utilisables dans n'importe quel
 - `.claude/skills/find-public-api/` : trouve une API publique (météo, sport, actus, devises…) dans l'annuaire
   [public-apis](https://github.com/public-apis/public-apis) (2 600+ API, licence MIT), vérifie qu'elle répond,
   puis la branche dans le projet. Script : `scripts/search_apis.py weather --no-auth --check`.
+- `guides/freellmapi.md` : marche à suivre pour ouvrir, à côté de Claude normal, une session Claude Code
+  sur des modèles gratuits (FreeLLMAPI), sans toucher à la configuration habituelle.
 - `.agents/skills/` : frontend-design (même skill, pour les autres outils).
 - `skills-lock.json` : d'où vient chaque skill.
 
